@@ -22,5 +22,10 @@ if [ -z "$MESSAGE" ]; then
 fi
 
 curl -s -X POST "https://api.telegram.org/bot$BOT_TOKEN/sendMessage" \
-	-d chat_id="$CHAT_ID" \
+	-d chat_id="$CHAT_ID_UAT" \
 	-d text="$MESSAGE" > /dev/null
+    
+curl -s -X POST "https://api.telegram.org/bot$BOT_TOKEN/sendMessage" \
+	-d chat_id="$CHAT_ID_PROD" \
+	-d text="$MESSAGE" > /dev/null
+
