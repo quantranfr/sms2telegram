@@ -1,2 +1,3 @@
 BOT_TOKEN="your real bot token"
-CHAT_ID="your real chat id"
+CHAT_ID_UAT="your test chat id"
+CHAT_ID_PROD="your real chat id"
